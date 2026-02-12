@@ -1,0 +1,33 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {
+    };
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        09D25F9DAFF04B89A47D02EA /* VPNManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 657CF526E2344617A20B1477 /* VPNManager.swift */; };
+        0D1FCFDB6414452B9BC408D0 /* SimpleRouterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DF26EAF645C4223A5F170EF /* SimpleRouterApp.swift */; };
+        CC19BF70CC934BE18B56449D /* TrafficDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0044D1DB037644BA901C9846 /* TrafficDetailView.swift */; };
+        F896D7ADDF2142C2861A003B /* UnmatchedDomainsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E8FFAFF5B0A4FAD85538FFE /* UnmatchedDomainsView.swift */; };
+        79DC55057FB74A2B943C2C9F /* TrafficView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 380A75214FF545C683CCCE65 /* TrafficView.swift */; };
+        1B26C8F1AEF342DF9A27D858 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7ABDF23E32F4CE4A9EE973D /* SettingsView.swift */; };
+        8EC4AF22BE9B41C18577BF0C /* ServerEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3204C23F1A574C1C9D38A799 /* ServerEditView.swift */; };
+        B6C8701D2D6B479A8F68F390 /* ServerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63014D33274B48C2A1A33A0E /* ServerView.swift */; };
+        26A5325C27FC452694A5806A /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334B6E41001547F09B2C8CE0 /* DashboardView.swift */; };
+        0DE70E7E50DC4BD6928F0B5D /* AppRulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31AB148E20714F21BFF3BC38 /* AppRulesView.swift */; };
+        73B11A36E4B44126B53EBFE0 /* CustomRuleEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC717AC02304B04A3541096 /* CustomRuleEditView.swift */; };
+        512DD1E92D8F45719700D282 /* RulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE75906557A8441FABEFBE1C /* RulesView.swift */; };
+        5BB2C0D7E3DD4124A85A08DD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF704B10C0EC49E49A5351A1 /* ContentView.swift */; };
+        B4A3D74B4C004753AE31CD4A /* MockDataGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B5117A48C184CC1A1E745D7 /* MockDataGenerator.swift */; };
+        B15612876B9748D398BC7F05 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C99E625DB4EC4332AEDB9A39 /* Constants.swift */; };
+        81792BFADA1C4C539DFD033B /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13DD9F43AF224CE6973A318F /* Logger.swift */; };
+        0D479C33C0B246109C432D12 /* TrafficRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570EBB6242F4426E95F13DBA /* TrafficRecord.swift */; };
+        A51706BA9B2248C585C701C3 /* ProxyConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9974082DF5E746689C215D24 /* ProxyConfig.swift */; };
+        A06E4C15E9784564894793EA /* UnmatchedDomain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 214723267AC34756AC3FDDC8 /* UnmatchedDomain.swift */; };
+        3DD9B1C0CF5E4EB7A02A67C1 /* AppMapping.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E1B044EA1044806BD416A89 /* AppMapping.swift */; };
+        8B07EA44E82D4E76A5C2E543 /* Rule.swift in Sources */ = {isa = PBXBuildFile; fileRef = C52D67795F8E447CBC1AB969 /* Rule.swift */; };
+        C54F99C0A02242C3AD668075 /* ConfigStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7885E880904677B6D0DF3F /* ConfigStorage.swift */; };
+        542350A9D1694094A1B9A9BB /* TrafficStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60231B0E632B4B9C959FA891 /* TrafficStorage.swift */; };
+/* End PBXBuildFile section */
